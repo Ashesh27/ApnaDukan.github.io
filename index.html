@@ -30,7 +30,7 @@
     .card {
       background: var(--card);
       width: 100%;
-      max-width: 410px;
+      max-width: 420px;
       border-radius: 24px;
       padding: 24px 20px 20px;
       box-shadow: 0 24px 50px rgba(15, 23, 42, 0.34);
@@ -62,11 +62,11 @@
       font-weight: 600;
     }
     .amount-box {
-      margin-top: 18px;
+      margin-top: 16px;
       background: var(--emerald-bg);
       border: 1.5px solid #a7f3d0;
       border-radius: 16px;
-      padding: 16px;
+      padding: 14px 16px;
       text-align: center;
     }
     .amount-label {
@@ -78,10 +78,86 @@
     }
     .amount-value {
       margin-top: 4px;
-      font-size: 34px;
+      font-size: 32px;
       font-weight: 900;
       color: var(--emerald);
       letter-spacing: -0.5px;
+    }
+    .choice-group {
+      margin-top: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .choice-title {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 2px;
+    }
+    .choice-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      border: 1.5px solid var(--border);
+      background: #f8fafc;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .choice-btn.active {
+      border-color: var(--primary);
+      background: #eef2ff;
+      box-shadow: 0 4px 12px rgba(67, 56, 202, 0.12);
+    }
+    .choice-left { display: flex; flex-direction: column; gap: 2px; }
+    .choice-main { font-size: 14px; font-weight: 800; color: var(--text); }
+    .choice-sub { font-size: 11.5px; color: var(--muted); font-weight: 600; }
+    .choice-amt { font-size: 16px; font-weight: 900; color: var(--primary); white-space: nowrap; }
+    .custom-wrap {
+      margin-top: 8px;
+      display: none;
+    }
+    .custom-wrap.show { display: block; }
+    .custom-input-row {
+      display: flex;
+      align-items: center;
+      border: 1.5px solid var(--primary);
+      border-radius: 12px;
+      background: #fff;
+      padding: 0 12px;
+    }
+    .custom-prefix {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--text);
+      margin-right: 6px;
+    }
+    .custom-input {
+      width: 100%;
+      border: none;
+      outline: none;
+      padding: 11px 0;
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--text);
+      background: transparent;
+    }
+    .custom-toggle-link {
+      margin-top: 8px;
+      background: none;
+      border: none;
+      color: var(--primary);
+      font-size: 12.5px;
+      font-weight: 800;
+      cursor: pointer;
+      text-decoration: underline;
     }
     .vpa-row {
       margin-top: 14px;
@@ -111,7 +187,7 @@
     .primary-btn {
       display: block;
       width: 100%;
-      margin-top: 18px;
+      margin-top: 16px;
       padding: 15px 16px;
       border-radius: 14px;
       background: linear-gradient(135deg, var(--primary) 0%, #2563eb 100%);
@@ -187,6 +263,75 @@
       font-size: 14px;
     }
     .hidden { display: none !important; }
+    .method-tabs {
+      margin-top: 14px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      padding: 4px;
+      background: #f1f5f9;
+      border-radius: 14px;
+    }
+    .method-tab {
+      border: none;
+      background: transparent;
+      border-radius: 10px;
+      padding: 10px 8px;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--muted);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      transition: all 0.15s ease;
+    }
+    .method-tab.active {
+      background: #ffffff;
+      color: var(--primary);
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.10);
+    }
+    .method-sub { font-size: 10.5px; font-weight: 700; opacity: 0.85; }
+    .card-box {
+      margin-top: 14px;
+      padding: 14px;
+      background: #faf5ff;
+      border: 1.5px solid #ddd6fe;
+      border-radius: 14px;
+    }
+    .card-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #4c1d95;
+      padding: 3px 0;
+    }
+    .card-row.total {
+      margin-top: 6px;
+      padding-top: 8px;
+      border-top: 1px dashed #c4b5fd;
+      font-size: 16px;
+      font-weight: 900;
+      color: #5b21b6;
+    }
+    .card-pay-btn {
+      display: block;
+      width: 100%;
+      margin-top: 14px;
+      padding: 15px 16px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #6d28d9 0%, #4338ca 100%);
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 800;
+      text-align: center;
+      text-decoration: none;
+      box-shadow: 0 10px 22px rgba(109, 40, 217, 0.28);
+    }
+    .card-pay-btn:active { transform: scale(0.99); }
     .toast {
       position: fixed;
       bottom: 24px;
@@ -207,55 +352,148 @@
 </head>
 <body>
   <div class="card">
-    <div class="badge">Direct UPI • 0% Fee</div>
+    <div id="topBadge" class="badge">Direct UPI • 0% Fee</div>
     <div id="shopName" class="shop-name">Apkaa Dukaan</div>
     <div id="billNote" class="bill-note">Instant Bank Transfer via UPI</div>
 
     <div id="paySection">
-      <div id="amountBox" class="amount-box">
+      <!-- Single-bill amount display (used when no extra old due) -->
+      <div id="singleAmountBox" class="amount-box hidden">
         <div class="amount-label">Amount Payable</div>
-        <div id="amountValue" class="amount-value">₹0.00</div>
+        <div id="singleAmountValue" class="amount-value">₹0.00</div>
+        <button id="toggleSingleCustom" type="button" class="custom-toggle-link">
+          Or pay a custom amount
+        </button>
       </div>
 
-      <div class="vpa-row">
-        <div>
-          <div class="vpa-label">UPI ID</div>
-          <div id="vpaText" class="vpa-text">-</div>
+      <!-- Multi-option Credit selector (when previous due exists: Pay Total / Pay This Bill / Custom) -->
+      <div id="creditChoices" class="choice-group hidden">
+        <div class="choice-title">Select Payment Amount</div>
+        <button id="optTotalBtn" type="button" class="choice-btn active">
+          <div class="choice-left">
+            <div class="choice-main">Pay Total Credit</div>
+            <div id="optTotalSub" class="choice-sub">This bill + previous due</div>
+          </div>
+          <div id="optTotalAmt" class="choice-amt">₹0</div>
+        </button>
+        <button id="optBillBtn" type="button" class="choice-btn">
+          <div class="choice-left">
+            <div class="choice-main">Pay This Bill Only</div>
+            <div class="choice-sub">Current invoice amount</div>
+          </div>
+          <div id="optBillAmt" class="choice-amt">₹0</div>
+        </button>
+        <button id="optCustomBtn" type="button" class="choice-btn">
+          <div class="choice-left">
+            <div class="choice-main">Custom Amount</div>
+            <div class="choice-sub">Enter any amount to pay</div>
+          </div>
+          <div class="choice-amt">Edit ✎</div>
+        </button>
+      </div>
+
+      <div id="customWrap" class="custom-wrap">
+        <div class="custom-input-row">
+          <span class="custom-prefix">₹</span>
+          <input id="customInput" type="number" inputmode="decimal" step="0.01" min="1" placeholder="Enter amount" class="custom-input" />
         </div>
-        <button id="copyVpaBtn" type="button" class="copy-btn">Copy</button>
       </div>
 
-      <a id="primaryPayBtn" href="#" class="primary-btn">Pay Now with UPI App →</a>
-
-      <div class="apps-title">Or open your app directly</div>
-      <div class="app-grid">
-        <a id="gpayBtn" href="#" class="app-btn">Google Pay</a>
-        <a id="phonepeBtn" href="#" class="app-btn">PhonePe</a>
-        <a id="paytmBtn" href="#" class="app-btn">Paytm</a>
-        <a id="bhimBtn" href="#" class="app-btn">BHIM / Other</a>
+      <!-- Method switcher (shown whenever Razorpay Card link is also configured) -->
+      <div id="methodTabs" class="method-tabs hidden">
+        <button id="tabUpiBtn" type="button" class="method-tab active">
+          <span>📱 Pay via UPI</span>
+          <span class="method-sub">0% Fee</span>
+        </button>
+        <button id="tabCardBtn" type="button" class="method-tab">
+          <span>💳 Pay via Card</span>
+          <span id="tabCardSub" class="method-sub">+1.5% Card Fee</span>
+        </button>
       </div>
 
-      <div class="tip">
-        If an app restricts payments from a browser link (common above ₹2,000 on personal UPI IDs),
-        tap <strong>Copy</strong> above and pay directly inside GPay / PhonePe using the copied UPI ID.
+      <!-- UPI Panel -->
+      <div id="upiPanel">
+        <div class="vpa-row">
+          <div>
+            <div class="vpa-label">UPI ID</div>
+            <div id="vpaText" class="vpa-text">-</div>
+          </div>
+          <button id="copyVpaBtn" type="button" class="copy-btn">Copy</button>
+        </div>
+
+        <a id="primaryPayBtn" href="#" class="primary-btn">Pay Now with UPI App →</a>
+
+        <div class="apps-title">Or open your app directly</div>
+        <div class="app-grid">
+          <a id="gpayBtn" href="#" class="app-btn">Google Pay</a>
+          <a id="phonepeBtn" href="#" class="app-btn">PhonePe</a>
+          <a id="paytmBtn" href="#" class="app-btn">Paytm</a>
+          <a id="bhimBtn" href="#" class="app-btn">BHIM / Other</a>
+        </div>
+
+        <div class="tip">
+          If an app restricts payments from a browser link (common above ₹2,000 on personal UPI IDs),
+          tap <strong>Copy</strong> above and pay directly inside GPay / PhonePe using the copied UPI ID.
+        </div>
+      </div>
+
+      <!-- Card / Razorpay Panel -->
+      <div id="cardPanel" class="hidden">
+        <div class="card-box">
+          <div class="card-row">
+            <span>Bill / Due Amount</span>
+            <span id="cardBaseVal">₹0</span>
+          </div>
+          <div id="cardFeeRow" class="card-row">
+            <span id="cardFeeLabel">Card Charge (1.5%)</span>
+            <span id="cardFeeVal">+ ₹0</span>
+          </div>
+          <div class="card-row total">
+            <span>Total Card Payable</span>
+            <span id="cardTotalVal">₹0</span>
+          </div>
+        </div>
+
+        <div class="vpa-row">
+          <div>
+            <div class="vpa-label">Razorpay Card Link</div>
+            <div id="rpLinkText" class="vpa-text">-</div>
+          </div>
+          <button id="copyCardAmtBtn" type="button" class="copy-btn">Copy ₹</button>
+        </div>
+
+        <a id="cardPayBtn" href="#" target="_blank" rel="noopener" class="card-pay-btn">
+          Pay by Card on Razorpay →
+        </a>
+
+        <div class="tip">
+          Tapping the button copies the exact card total to your clipboard and opens Razorpay —
+          enter/paste the amount and complete your Credit or Debit Card payment securely.
+        </div>
       </div>
     </div>
 
     <div id="setupSection" class="setup-box">
       <div class="tip" style="background:#eef2ff;border-color:#c7d2fe;color:#312e81;">
         <strong>Redirect page is live!</strong> Copy this page URL and paste it in
-        <strong>Apkaa Dukaan → Settings → UPI ID &amp; Web Redirect</strong>.
+        <strong>Apkaa Dukaan → Settings → UPI ID &amp; Web Pay Link</strong>.
       </div>
       <label for="testVpa">Test with your UPI ID</label>
       <input id="testVpa" type="text" placeholder="9876543210@ybl" />
-      <label for="testAmt">Test Amount (₹)</label>
-      <input id="testAmt" type="number" step="0.01" placeholder="100" />
+      <label for="testAmt">This Bill Amount (₹)</label>
+      <input id="testAmt" type="number" step="0.01" placeholder="1000" />
+      <label for="testTot">Optional Total Credit with Old Due (₹)</label>
+      <input id="testTot" type="number" step="0.01" placeholder="1300" />
+      <label for="testRp">Optional Razorpay.me Link (For Card Option)</label>
+      <input id="testRp" type="url" placeholder="https://razorpay.me/@yourhandle" />
+      <label for="testCfee">Card Surcharge % (default 1.5)</label>
+      <input id="testCfee" type="number" step="0.1" value="1.5" placeholder="1.5" />
       <button id="testPreviewBtn" type="button" class="primary-btn" style="border:none;cursor:pointer;">
         Preview Customer Payment Page
       </button>
     </div>
 
-    <div class="footer">Powered by Apkaa Dukaan</div>
+    <div class="footer">Powered by Apkaa Dukaan • Created by Ashesh Gupta</div>
   </div>
 
   <div id="toast" class="toast">Copied to clipboard</div>
@@ -266,23 +504,37 @@
       var rawPa = (q.get('pa') || '').trim();
       var pn = (q.get('pn') || 'Apkaa Dukaan').trim();
       var rawAm = (q.get('am') || '').trim();
+      var rawTot = (q.get('tot') || '').trim();
       var tn = (q.get('tn') || '').trim();
       var tr = (q.get('tr') || '').trim();
       var cu = (q.get('cu') || 'INR').trim().toUpperCase();
+      var rawRp = (q.get('rp') || '').trim();
+      var rawCfee = (q.get('cfee') || '').trim();
+      var cardIncluded = q.get('cardInc') === '1';
+      var preferredMode = (q.get('mode') || '').trim().toLowerCase();
 
       var validVpa = /^[a-zA-Z0-9._-]{2,}@[a-zA-Z0-9.-]{2,}$/.test(rawPa);
-      if (!validVpa) {
+      var validRp = /^https?:\/\/.+/i.test(rawRp);
+      if (!validVpa && !validRp) {
         document.getElementById('paySection').classList.add('hidden');
         document.getElementById('setupSection').style.display = 'block';
         document.getElementById('testPreviewBtn').addEventListener('click', function () {
           var vpa = document.getElementById('testVpa').value.trim();
           var amt = document.getElementById('testAmt').value.trim();
-          if (!vpa) return;
+          var tot = document.getElementById('testTot').value.trim();
+          var rp = document.getElementById('testRp').value.trim();
+          var cfee = document.getElementById('testCfee').value.trim();
+          if (!vpa && !rp) return;
           var next = new URLSearchParams();
-          next.set('pa', vpa);
+          if (vpa) next.set('pa', vpa);
           next.set('pn', 'Apkaa Dukaan Demo');
           if (amt) next.set('am', Number(amt).toFixed(2));
-          next.set('tn', 'Bill Test');
+          if (tot) next.set('tot', Number(tot).toFixed(2));
+          if (rp) {
+            next.set('rp', /^https?:\/\//i.test(rp) ? rp : ('https://' + rp));
+            if (cfee) next.set('cfee', cfee);
+          }
+          next.set('tn', 'Bill Demo');
           window.location.search = '?' + next.toString();
         });
         return;
@@ -292,80 +544,267 @@
       if (tn || tr) {
         document.getElementById('billNote').textContent = tn ? tn : ('Ref: ' + tr);
       }
+      document.getElementById('vpaText').textContent = validVpa ? rawPa : '-';
 
-      var upiParams = new URLSearchParams();
-      upiParams.set('pa', rawPa);
-      if (pn) upiParams.set('pn', pn);
+      function parsePos(str) {
+        if (!/^\d+(\.\d{1,2})?$/.test(str)) return 0;
+        var n = Number(str);
+        return (isFinite(n) && n > 0) ? n : 0;
+      }
+      function fmtRs(n) {
+        return '₹' + (Math.abs(n - Math.round(n)) < 0.005 ? Math.round(n).toLocaleString('en-IN') : n.toFixed(2));
+      }
+      function copyText(txt, msg) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(txt).then(function () { showToast(msg); });
+        } else {
+          var tmp = document.createElement('textarea');
+          tmp.value = txt;
+          document.body.appendChild(tmp);
+          tmp.select();
+          document.execCommand('copy');
+          document.body.removeChild(tmp);
+          showToast(msg);
+        }
+      }
+      function buildCardHref(amt) {
+        if (!validRp) return '#';
+        try {
+          var u = new URL(rawRp);
+          if (u.hostname.toLowerCase().indexOf('pages.razorpay.com') !== -1 && amt > 0) {
+            u.searchParams.set('amount', Math.abs(amt - Math.round(amt)) < 0.005 ? String(Math.round(amt)) : amt.toFixed(2));
+            return u.toString();
+          }
+        } catch (e) {}
+        return rawRp;
+      }
 
-      var hasAmt = /^\d+(\.\d{1,2})?$/.test(rawAm) && Number(rawAm) > 0;
-      if (hasAmt) {
-        var amFixed = Number(rawAm).toFixed(2);
-        upiParams.set('am', amFixed);
-        document.getElementById('amountValue').textContent = '₹' + amFixed;
-        document.getElementById('primaryPayBtn').textContent = 'Pay ₹' + amFixed + ' Now →';
+      var cardFeePct = parsePos(rawCfee);
+      var billAmt = parsePos(rawAm);
+      var totalCreditAmt = parsePos(rawTot);
+      var hasSplitChoices = billAmt > 0 && totalCreditAmt > billAmt + 0.01;
+      var selectedMode = hasSplitChoices ? 'total' : 'bill';
+      var payMethod = (!validVpa || (validRp && preferredMode === 'card')) ? 'card' : 'upi';
+      var currentCardPayTotal = 0;
+
+      var topBadge = document.getElementById('topBadge');
+      var singleBox = document.getElementById('singleAmountBox');
+      var singleVal = document.getElementById('singleAmountValue');
+      var creditChoices = document.getElementById('creditChoices');
+      var customWrap = document.getElementById('customWrap');
+      var customInput = document.getElementById('customInput');
+      var optTotalBtn = document.getElementById('optTotalBtn');
+      var optBillBtn = document.getElementById('optBillBtn');
+      var optCustomBtn = document.getElementById('optCustomBtn');
+      var methodTabs = document.getElementById('methodTabs');
+      var tabUpiBtn = document.getElementById('tabUpiBtn');
+      var tabCardBtn = document.getElementById('tabCardBtn');
+      var tabCardSub = document.getElementById('tabCardSub');
+      var upiPanel = document.getElementById('upiPanel');
+      var cardPanel = document.getElementById('cardPanel');
+
+      if (validVpa && validRp) {
+        methodTabs.classList.remove('hidden');
+        tabCardSub.textContent = cardIncluded
+          ? 'Fee Included'
+          : (cardFeePct > 0 ? ('+' + cardFeePct + '% Card Fee') : 'Via Razorpay');
+      }
+      if (validRp) {
+        document.getElementById('rpLinkText').textContent = rawRp;
+      }
+
+      function applyPayMethodUI() {
+        var isCard = payMethod === 'card' && validRp;
+        tabUpiBtn.classList.toggle('active', !isCard);
+        tabCardBtn.classList.toggle('active', isCard);
+        upiPanel.classList.toggle('hidden', isCard || !validVpa);
+        cardPanel.classList.toggle('hidden', !isCard);
+        if (isCard) {
+          topBadge.textContent = cardIncluded || cardFeePct <= 0
+            ? 'Card Payment • Razorpay'
+            : ('Card Payment • +' + cardFeePct + '% Fee');
+        } else {
+          topBadge.textContent = 'Direct UPI • 0% Fee';
+        }
+      }
+
+      tabUpiBtn.addEventListener('click', function () { payMethod = 'upi'; applyPayMethodUI(); });
+      tabCardBtn.addEventListener('click', function () { payMethod = 'card'; applyPayMethodUI(); });
+
+      function updatePayLinks(chosenAmount) {
+        // Update UPI links
+        if (validVpa) {
+          var upiParams = new URLSearchParams();
+          upiParams.set('pa', rawPa);
+          if (pn) upiParams.set('pn', pn);
+          if (chosenAmount > 0) upiParams.set('am', chosenAmount.toFixed(2));
+          upiParams.set('cu', cu || 'INR');
+          if (tn) upiParams.set('tn', tn);
+          if (tr) upiParams.set('tr', tr);
+
+          var query = upiParams.toString();
+          var genericUpi = 'upi://pay?' + query;
+          var fallback = encodeURIComponent(window.location.href);
+
+          function buildAndroidIntent(pkg) {
+            var pkgPart = pkg ? ('package=' + pkg + ';') : '';
+            return 'intent://pay?' + query + '#Intent;scheme=upi;' + pkgPart + 'S.browser_fallback_url=' + fallback + ';end';
+          }
+
+          var ua = navigator.userAgent || '';
+          var isAndroid = /Android/i.test(ua);
+          var isIOS = /iPhone|iPad|iPod/i.test(ua);
+
+          var primaryBtn = document.getElementById('primaryPayBtn');
+          primaryBtn.textContent = chosenAmount > 0
+            ? ('Pay ' + fmtRs(chosenAmount) + ' via UPI →')
+            : 'Pay Now with UPI App →';
+
+          if (isAndroid) {
+            primaryBtn.href = buildAndroidIntent('');
+            document.getElementById('gpayBtn').href = buildAndroidIntent('com.google.android.apps.nbu.paisa.user');
+            document.getElementById('phonepeBtn').href = buildAndroidIntent('com.phonepe.app');
+            document.getElementById('paytmBtn').href = buildAndroidIntent('net.one97.paytm');
+            document.getElementById('bhimBtn').href = genericUpi;
+          } else if (isIOS) {
+            primaryBtn.href = genericUpi;
+            document.getElementById('gpayBtn').href = 'tez://upi/pay?' + query;
+            document.getElementById('phonepeBtn').href = 'phonepe://pay?' + query;
+            document.getElementById('paytmBtn').href = 'paytmmp://pay?' + query;
+            document.getElementById('bhimBtn').href = genericUpi;
+          } else {
+            primaryBtn.href = genericUpi;
+            document.getElementById('gpayBtn').href = genericUpi;
+            document.getElementById('phonepeBtn').href = genericUpi;
+            document.getElementById('paytmBtn').href = genericUpi;
+            document.getElementById('bhimBtn').href = genericUpi;
+          }
+        }
+
+        // Update Card / Razorpay breakdown & href
+        if (validRp) {
+          var feeAmt = (!cardIncluded && cardFeePct > 0 && chosenAmount > 0)
+            ? Math.round(chosenAmount * cardFeePct) / 100
+            : 0;
+          var totalCardAmt = Math.round((chosenAmount + feeAmt) * 100) / 100;
+          currentCardPayTotal = totalCardAmt;
+
+          document.getElementById('cardBaseVal').textContent = fmtRs(chosenAmount);
+          var feeRow = document.getElementById('cardFeeRow');
+          if (cardIncluded) {
+            feeRow.classList.remove('hidden');
+            document.getElementById('cardFeeLabel').textContent = 'Card Surcharge';
+            document.getElementById('cardFeeVal').textContent = 'Included';
+          } else if (cardFeePct > 0) {
+            feeRow.classList.remove('hidden');
+            document.getElementById('cardFeeLabel').textContent = 'Card Charge (' + cardFeePct + '%)';
+            document.getElementById('cardFeeVal').textContent = '+ ' + fmtRs(feeAmt);
+          } else {
+            feeRow.classList.add('hidden');
+          }
+          document.getElementById('cardTotalVal').textContent = fmtRs(totalCardAmt);
+
+          var cardBtn = document.getElementById('cardPayBtn');
+          cardBtn.textContent = totalCardAmt > 0
+            ? ('Pay ' + fmtRs(totalCardAmt) + ' by Card (Razorpay) →')
+            : 'Pay by Card on Razorpay →';
+          cardBtn.href = buildCardHref(totalCardAmt);
+        }
+      }
+
+      if (hasSplitChoices) {
+        var oldDue = totalCreditAmt - billAmt;
+        creditChoices.classList.remove('hidden');
+        document.getElementById('optTotalAmt').textContent = fmtRs(totalCreditAmt);
+        document.getElementById('optTotalSub').textContent =
+          'This bill ' + fmtRs(billAmt) + ' + old due ' + fmtRs(oldDue);
+        document.getElementById('optBillAmt').textContent = fmtRs(billAmt);
+
+        function selectCreditMode(mode) {
+          selectedMode = mode;
+          optTotalBtn.classList.toggle('active', mode === 'total');
+          optBillBtn.classList.toggle('active', mode === 'bill');
+          optCustomBtn.classList.toggle('active', mode === 'custom');
+          if (mode === 'custom') {
+            customWrap.classList.add('show');
+            customInput.focus();
+            var cv = parseFloat(customInput.value);
+            updatePayLinks(isFinite(cv) && cv > 0 ? cv : 0);
+          } else {
+            customWrap.classList.remove('show');
+            updatePayLinks(mode === 'total' ? totalCreditAmt : billAmt);
+          }
+        }
+
+        optTotalBtn.addEventListener('click', function () { selectCreditMode('total'); });
+        optBillBtn.addEventListener('click', function () { selectCreditMode('bill'); });
+        optCustomBtn.addEventListener('click', function () { selectCreditMode('custom'); });
+        customInput.addEventListener('input', function () {
+          if (selectedMode === 'custom') {
+            var cv = parseFloat(customInput.value);
+            updatePayLinks(isFinite(cv) && cv > 0 ? cv : 0);
+          }
+        });
+        selectCreditMode('total');
+      } else if (billAmt > 0) {
+        singleBox.classList.remove('hidden');
+        singleVal.textContent = fmtRs(billAmt);
+        var singleCustomOpen = false;
+        document.getElementById('toggleSingleCustom').addEventListener('click', function () {
+          singleCustomOpen = !singleCustomOpen;
+          customWrap.classList.toggle('show', singleCustomOpen);
+          this.textContent = singleCustomOpen ? ('Reset to ' + fmtRs(billAmt)) : 'Or pay a custom amount';
+          if (singleCustomOpen) {
+            customInput.focus();
+            var cv = parseFloat(customInput.value);
+            updatePayLinks(isFinite(cv) && cv > 0 ? cv : billAmt);
+          } else {
+            customInput.value = '';
+            updatePayLinks(billAmt);
+          }
+        });
+        customInput.addEventListener('input', function () {
+          if (singleCustomOpen) {
+            var cv = parseFloat(customInput.value);
+            updatePayLinks(isFinite(cv) && cv > 0 ? cv : billAmt);
+          }
+        });
+        updatePayLinks(billAmt);
       } else {
-        document.getElementById('amountBox').classList.add('hidden');
+        customWrap.classList.add('show');
+        customInput.addEventListener('input', function () {
+          var cv = parseFloat(customInput.value);
+          updatePayLinks(isFinite(cv) && cv > 0 ? cv : 0);
+        });
+        updatePayLinks(0);
       }
 
-      upiParams.set('cu', cu || 'INR');
-      if (tn) upiParams.set('tn', tn);
-      if (tr) upiParams.set('tr', tr);
-
-      var query = upiParams.toString();
-      var genericUpi = 'upi://pay?' + query;
-      var fallback = encodeURIComponent(window.location.href);
-
-      function buildAndroidIntent(pkg) {
-        var pkgPart = pkg ? ('package=' + pkg + ';') : '';
-        return 'intent://pay?' + query + '#Intent;scheme=upi;' + pkgPart + 'S.browser_fallback_url=' + fallback + ';end';
-      }
-
-      var ua = navigator.userAgent || '';
-      var isAndroid = /Android/i.test(ua);
-      var isIOS = /iPhone|iPad|iPod/i.test(ua);
-
-      document.getElementById('vpaText').textContent = rawPa;
-
-      if (isAndroid) {
-        document.getElementById('primaryPayBtn').href = buildAndroidIntent('');
-        document.getElementById('gpayBtn').href = buildAndroidIntent('com.google.android.apps.nbu.paisa.user');
-        document.getElementById('phonepeBtn').href = buildAndroidIntent('com.phonepe.app');
-        document.getElementById('paytmBtn').href = buildAndroidIntent('net.one97.paytm');
-        document.getElementById('bhimBtn').href = genericUpi;
-      } else if (isIOS) {
-        document.getElementById('primaryPayBtn').href = genericUpi;
-        document.getElementById('gpayBtn').href = 'tez://upi/pay?' + query;
-        document.getElementById('phonepeBtn').href = 'phonepe://pay?' + query;
-        document.getElementById('paytmBtn').href = 'paytmmp://pay?' + query;
-        document.getElementById('bhimBtn').href = genericUpi;
-      } else {
-        document.getElementById('primaryPayBtn').href = genericUpi;
-        document.getElementById('gpayBtn').href = genericUpi;
-        document.getElementById('phonepeBtn').href = genericUpi;
-        document.getElementById('paytmBtn').href = genericUpi;
-        document.getElementById('bhimBtn').href = genericUpi;
-      }
+      applyPayMethodUI();
 
       var toastEl = document.getElementById('toast');
       function showToast(msg) {
         toastEl.textContent = msg;
         toastEl.classList.add('show');
-        setTimeout(function () { toastEl.classList.remove('show'); }, 2000);
+        setTimeout(function () { toastEl.classList.remove('show'); }, 2200);
       }
 
       document.getElementById('copyVpaBtn').addEventListener('click', function () {
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(rawPa).then(function () {
-            showToast('UPI ID copied: ' + rawPa);
-          });
-        } else {
-          var tmp = document.createElement('textarea');
-          tmp.value = rawPa;
-          document.body.appendChild(tmp);
-          tmp.select();
-          document.execCommand('copy');
-          document.body.removeChild(tmp);
-          showToast('UPI ID copied: ' + rawPa);
+        copyText(rawPa, 'UPI ID copied: ' + rawPa);
+      });
+      document.getElementById('copyCardAmtBtn').addEventListener('click', function () {
+        if (currentCardPayTotal > 0) {
+          var copyNum = Math.abs(currentCardPayTotal - Math.round(currentCardPayTotal)) < 0.005
+            ? String(Math.round(currentCardPayTotal))
+            : currentCardPayTotal.toFixed(2);
+          copyText(copyNum, 'Copied ₹' + copyNum + ' — paste on Razorpay');
+        }
+      });
+      document.getElementById('cardPayBtn').addEventListener('click', function () {
+        if (currentCardPayTotal > 0) {
+          var copyNum = Math.abs(currentCardPayTotal - Math.round(currentCardPayTotal)) < 0.005
+            ? String(Math.round(currentCardPayTotal))
+            : currentCardPayTotal.toFixed(2);
+          copyText(copyNum, 'Copied ₹' + copyNum + ' — paste on Razorpay');
         }
       });
     })();
